@@ -1,0 +1,8 @@
+# Never commit secrets or machine-local state
+*.key
+*.pem
+.env
+.env.*
+*secret*
+*token*
+.local/state/

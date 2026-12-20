@@ -1,0 +1,12 @@
+# Fedora Mac colours for ytm-player, on top of the "tokyo-night" Textual theme
+# (set by install.sh in config.toml: [ui] theme = "tokyo-night").
+[colors]
+playback_bar_bg = "#1C2030"
+selected_item = "#294172"
+progress_filled = "#51A2DA"
+progress_empty = "#3A4054"
+lyrics_played = "#7D8597"
+lyrics_current = "#7DBEF0"
+lyrics_upcoming = "#AAB2C0"
+active_tab = "#FFFFFF"
+inactive_tab = "#7D8597"

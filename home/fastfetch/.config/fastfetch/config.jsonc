@@ -1,0 +1,158 @@
+// Fedora Mac — fastfetch config (generated layout, edit freely)
+// Logo: truecolor half-block render of assets/logo/fedora-mac.svg (scripts/make-ansi-logo.py).
+// For the real image in Konsole/kitty: set logo.type to "kitty-direct" and source to ~/.config/fastfetch/logo.png.
+// Local IP is left out on purpose, so screenshots don't leak your network.
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file-raw",
+    "source": "~/.config/fastfetch/logo.ansi",
+    "width": 32,
+    "height": 16,
+    "padding": {
+      "top": 3,
+      "left": 2,
+      "right": 4
+    }
+  },
+  "display": {
+    "separator": " ",
+    "color": {
+      "title": "1;38;2;125;190;240",
+      "output": "38;2;224;230;240"
+    },
+    "key": {
+      "width": 16
+    },
+    "size": {
+      "binaryPrefix": "iec",
+      "ndigits": 1
+    },
+    "percent": {
+      "type": [
+        "num",
+        "num-color"
+      ],
+      "color": {
+        "green": "38;2;40;200;64",
+        "yellow": "38;2;254;188;46",
+        "red": "38;2;255;95;87"
+      }
+    },
+    "showErrors": false
+  },
+  "modules": [
+    {
+      "type": "title",
+      "format": "\u001b[1;38;2;255;255;255m{user-name}\u001b[0;38;2;125;135;151m @ \u001b[1;38;2;125;190;240m{host-name}"
+    },
+    {
+      "type": "custom",
+      "format": ""
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;60;110;180m\u256d\u2500 \u001b[1;38;2;125;190;240mSystem\u001b[0m\u001b[38;2;60;110;180m \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m"
+    },
+    {
+      "type": "os",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\uf30a  OS",
+      "format": "{name} {version-id} \u00b7 {arch}"
+    },
+    {
+      "type": "kernel",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\uf17c  Kernel",
+      "format": "{release}"
+    },
+    {
+      "type": "uptime",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\udb80\udd50  Uptime"
+    },
+    {
+      "type": "packages",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\udb80\udfd6  Packages"
+    },
+    {
+      "type": "shell",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\uf489  Shell",
+      "format": "{pretty-name} {version}"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;60;110;180m\u251c\u2500 \u001b[1;38;2;125;190;240mDesktop\u001b[0m\u001b[38;2;60;110;180m \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m"
+    },
+    {
+      "type": "de",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\uf108  Desktop",
+      "format": "{pretty-name} {version}"
+    },
+    {
+      "type": "wm",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\uf2d0  Windows",
+      "format": "{pretty-name} \u00b7 {protocol-name}"
+    },
+    {
+      "type": "theme",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\udb80\ude7c  Theme",
+      "format": "{theme1}"
+    },
+    {
+      "type": "icons",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\udb80\udc3b  Icons",
+      "format": "{icons1}"
+    },
+    {
+      "type": "font",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\uf031  Font",
+      "format": "{font1}"
+    },
+    {
+      "type": "display",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\udb80\udf79  Display",
+      "format": "{name} \u00b7 {width}\u00d7{height} @ {refresh-rate} Hz"
+    },
+    {
+      "type": "terminal",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\uf120  Terminal",
+      "format": "{pretty-name} {version}"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;60;110;180m\u251c\u2500 \u001b[1;38;2;125;190;240mHardware\u001b[0m\u001b[38;2;60;110;180m \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m"
+    },
+    {
+      "type": "cpu",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\udb83\udee0  CPU",
+      "format": "{name} \u00b7 {cores-logical} threads"
+    },
+    {
+      "type": "gpu",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\udb82\udcae  GPU",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\uf2db  Memory",
+      "format": "{used} / {total}  {percentage}"
+    },
+    {
+      "type": "disk",
+      "key": "\u001b[38;2;60;110;180m\u2502 \u001b[38;2;125;190;240m\udb80\udeca  Disk",
+      "folders": "/",
+      "format": "{size-used} / {size-total}  {size-percentage}"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;60;110;180m\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": ""
+    },
+    {
+      "type": "colors",
+      "symbol": "circle",
+      "paddingLeft": 2
+    }
+  ]
+}

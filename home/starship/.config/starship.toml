@@ -1,0 +1,59 @@
+# Fedora Mac prompt: a quiet two-line prompt in Fedora blue with macOS traffic-light accents.
+"$schema" = 'https://starship.rs/config-schema.json'
+add_newline = true
+format = """
+[](fg:#3C6EB4)[ 󰣛 ](bg:#3C6EB4 fg:#FFFFFF)[](fg:#3C6EB4 bg:#294172)\
+$directory[](fg:#294172 bg:#1C2333)$git_branch$git_status[](fg:#1C2333)\
+$fill$python$nodejs$rust$golang$cmd_duration$time
+$character"""
+
+[fill]
+symbol = ' '
+
+[directory]
+style = 'bg:#294172 fg:#FFFFFF'
+format = '[ $path ]($style)[$read_only]($read_only_style)'
+truncation_length = 3
+truncation_symbol = '…/'
+home_symbol = '~'
+read_only = ' 󰌾'
+read_only_style = 'bg:#294172 fg:#FF5F57'
+
+[git_branch]
+symbol = ''
+style = 'bg:#1C2333 fg:#7DBEF0'
+format = '[ $symbol $branch ]($style)'
+
+[git_status]
+style = 'bg:#1C2333 fg:#FEBC2E'
+format = '[$all_status$ahead_behind ]($style)'
+
+[character]
+success_symbol = '[❯](bold #28C840)'
+error_symbol = '[❯](bold #FF5F57)'
+vimcmd_symbol = '[❮](bold #FEBC2E)'
+
+[cmd_duration]
+min_time = 2000
+format = '[ 󱦟 $duration ](fg:#FEBC2E)'
+
+[time]
+disabled = false
+time_format = '%H:%M'
+format = '[ 󰥔 $time](fg:#7D8597)'
+
+[python]
+format = '[ $symbol$version ](fg:#7DBEF0)'
+symbol = ' '
+
+[nodejs]
+format = '[ $symbol$version ](fg:#28C840)'
+symbol = ' '
+
+[rust]
+format = '[ $symbol$version ](fg:#FF8078)'
+symbol = ' '
+
+[golang]
+format = '[ $symbol$version ](fg:#5AC8DC)'
+symbol = ' '
