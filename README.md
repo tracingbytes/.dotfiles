@@ -23,7 +23,7 @@ macOS-style KDE Plasma 6 for Fedora, with its own Fedora-blue logo instead of an
 ## Install
 
 ```bash
-git clone https://github.com/stoodeni/.dotfiles.git ~/.dotfiles
+git clone https://github.com/tracingbytes/.dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
 bash install.sh --dry-run              # shows every step, changes nothing
 bash install.sh                        # asks before doing anything
@@ -33,6 +33,18 @@ Options: `--light`, `--no-packages` (no sudo at all), `--configs-only` (re-link 
 
 Log out and back in once afterwards. Installed Brave / VS Code / Steam later? Run
 `bash scripts/apply-plasma.sh` again and they'll appear in the dock.
+
+## Navy variant
+
+`bash scripts/apply-blue.sh` swaps WhiteSur's neutral greys for the navy of the wallpaper and Konsole
+profile, with Fedora blue as the accent. Run it after `install.sh` and `scripts/polish.sh`.
+
+- `scripts/build-blue-theme.py` recolours a copy of the installed WhiteSur themes: colour scheme, Plasma
+  style, window borders, Kvantum, GTK 2/3/4. The originals stay as they are.
+- kitty, cava, mpv and btop get matching configs from `home/`, VS Code a theme from `apps/vscode/`.
+- Brave: `brave://extensions` > Developer mode > Load unpacked > `apps/brave-theme`.
+- YouTube, YouTube Music and Canva: import `apps/web/fedora-mac-stylus.json` in the Stylus extension.
+- Back to grey: `bash scripts/apply-plasma.sh dark && bash scripts/polish.sh dark`.
 
 ## Undo
 

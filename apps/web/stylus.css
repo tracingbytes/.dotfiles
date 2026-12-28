@@ -1,0 +1,14 @@
+/* Fedora Mac · Stylus' own pages (manager, editor, popup) */
+:root {
+  color-scheme: dark;
+  --bg: #161925 !important; --fg: #e0e6f0 !important; --input-bg: #283250 !important;
+  --cmin: #000 !important; --cmax: #fff !important;
+  --c100: #161925 !important; --c99: #181b29 !important; --c98: #1a1e2c !important; --c97: #1c2030 !important;
+  --c95: #1f2436 !important; --c90: #262c42 !important; --c85: #2c334c !important; --c80: #323b57 !important;
+  --c75: #364060 !important; --c70: #3e4d72 !important; --c65: #48577d !important; --c60: #536288 !important;
+  --c50: #636b80 !important; --c45: #7580a0 !important; --c40: #8a9bbd !important; --c35: #98a6c2 !important;
+  --c30: #a6b2ca !important; --c20: #b8c2d5 !important; --c10: #c8ceda !important; --c00: #e0e6f0 !important;
+  --accent-1: #7dbef0 !important; --accent-2: #51a2da !important; --accent-3: #3c6eb4 !important;
+  --accent-4: #294172 !important; --accent-5: #1f2a4a !important;
+}
+::selection { background: #3c6eb4; color: #fff; }

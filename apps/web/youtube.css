@@ -1,0 +1,22 @@
+/* Fedora Mac · YouTube (www.youtube.com), dark theme recoloured */
+html[dark], [dark] {
+  --yt-spec-base-background: #161925 !important;
+  --yt-spec-raised-background: #1c2030 !important;
+  --yt-spec-menu-background: #1c2030 !important;
+  --yt-spec-general-background-a: #161925 !important;
+  --yt-spec-general-background-b: #161925 !important;
+  --yt-spec-general-background-c: #1c2030 !important;
+  --yt-spec-brand-background-solid: #161925 !important;
+  --yt-spec-brand-background-primary: rgba(22, 25, 37,0.98) !important;
+  --yt-spec-badge-chip-background: rgba(125, 190, 240,0.1) !important;
+  --yt-spec-additive-background: rgba(125, 190, 240,0.1) !important;
+  --yt-spec-10-percent-layer: rgba(125, 190, 240,0.12) !important;
+  --yt-spec-text-primary: #e0e6f0 !important;
+  --yt-spec-text-secondary: #8a9bbd !important;
+  --yt-spec-call-to-action: #7dbef0 !important;
+  --yt-spec-static-brand-red: #51a2da !important;
+  --yt-spec-red-indicator: #51a2da !important;
+  --yt-brand-youtube-red: #51a2da !important;
+}
+.ytp-play-progress, .ytp-swatch-background-color { background: #51a2da !important; }
+::selection { background: #7dbef0; color: #161925; }

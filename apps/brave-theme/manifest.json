@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Fedora Mac",
+  "version": "1.0",
+  "description": "Navy and Fedora blue, matching the Fedora Mac desktop",
+  "theme": {
+    "colors": {
+      "frame": [22, 25, 37],
+      "frame_inactive": [22, 25, 37],
+      "frame_incognito": [28, 32, 48],
+      "toolbar": [28, 32, 48],
+      "tab_text": [224, 230, 240],
+      "tab_background_text": [138, 155, 189],
+      "tab_background_text_inactive": [62, 77, 114],
+      "bookmark_text": [125, 190, 240],
+      "toolbar_text": [224, 230, 240],
+      "toolbar_button_icon": [125, 190, 240],
+      "omnibox_background": [40, 50, 80],
+      "omnibox_text": [224, 230, 240],
+      "ntp_background": [22, 25, 37],
+      "ntp_text": [224, 230, 240],
+      "ntp_link": [125, 190, 240],
+      "button_background": [81, 162, 218]
+    },
+    "tints": {
+      "buttons": [0.57, 0.6, 0.75]
+    },
+    "properties": { "ntp_background_alignment": "center" }
+  }
+}

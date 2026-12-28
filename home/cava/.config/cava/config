@@ -1,0 +1,16 @@
+# Fedora Mac · cava
+[general]
+bar_width = 2
+bar_spacing = 1
+framerate = 60
+
+[color]
+gradient = 1
+gradient_count = 4
+gradient_color_1 = '#294172'
+gradient_color_2 = '#3c6eb4'
+gradient_color_3 = '#51a2da'
+gradient_color_4 = '#7dbef0'
+
+[smoothing]
+noise_reduction = 77

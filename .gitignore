@@ -6,3 +6,7 @@
 *secret*
 *token*
 .local/state/
+
+# Built or cached
+*.vsix
+Cached Theme.pak

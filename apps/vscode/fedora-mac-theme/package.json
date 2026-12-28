@@ -1,0 +1,12 @@
+{
+  "name": "fedora-mac-theme",
+  "displayName": "Fedora Mac",
+  "description": "Navy and Fedora blue, matching the Fedora Mac desktop",
+  "version": "1.0.0",
+  "publisher": "fedora-mac",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [{ "label": "Fedora Mac", "uiTheme": "vs-dark", "path": "./themes/fedora-mac-color-theme.json" }]
+  }
+}

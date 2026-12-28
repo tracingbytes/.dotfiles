@@ -1,0 +1,9 @@
+/* Fedora Mac · Canva (www.canva.com)
+   Canva's class and variable names are generated and change with every release,
+   so this only touches things with stable names. For the rest, switch Canva to its
+   own dark theme: avatar (top right) > Settings > Your account > Theme > Dark. */
+::selection { background: #7dbef0; color: #161925; }
+::-webkit-scrollbar { width: 10px; height: 10px; background: transparent; }
+::-webkit-scrollbar-thumb { background: #3e4d72; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #8a9bbd; }
+:focus-visible { outline-color: #7dbef0 !important; }

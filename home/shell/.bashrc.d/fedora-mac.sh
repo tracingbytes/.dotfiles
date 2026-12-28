@@ -19,6 +19,11 @@ if command -v eza >/dev/null 2>&1; then
 fi
 command -v bat >/dev/null 2>&1 && alias cat='bat --paging=never --style=plain'
 
+# CLI colours in the same palette (a session that sets its own wins)
+export BAT_THEME="${BAT_THEME:-base16}"     # bat follows the terminal colours
+export FZF_DEFAULT_OPTS="${FZF_DEFAULT_OPTS:---color=bg+:#283250,bg:-1,spinner:#febc2e,hl:#51a2da,fg:#c8ceda,header:#51a2da,info:#8a9bbd,pointer:#7dbef0,marker:#febc2e,fg+:#e0e6f0,prompt:#7dbef0,hl+:#51a2da,border:#3e4d72 --border=rounded --prompt='❯ '}"
+export EZA_COLORS="${EZA_COLORS:-da=38;2;138;155;189:uu=38;2;125;190;240:gu=38;2;138;155;189}"
+
 # macOS-flavoured helpers
 alias open='xdg-open'
 alias pbcopy='wl-copy'

@@ -1,0 +1,62 @@
+[
+ {
+  "id": 1,
+  "name": "Fedora Mac · YouTube Music",
+  "enabled": true,
+  "updateUrl": null,
+  "installDate": 1798491198395,
+  "sections": [
+   {
+    "code": "/* Fedora Mac · YouTube Music (music.youtube.com) */\nhtml, ytmusic-app, :root {\n  --fm-ink: #161925; --fm-base: #1c2030; --fm-surface: #283250; --fm-overlay: #3e4d72;\n  --fm-muted: #8a9bbd; --fm-text: #e0e6f0; --fm-light: #7dbef0; --fm-accent: #51a2da;\n\n  --ytmusic-background: var(--fm-ink) !important;\n  --ytmusic-general-background-a: var(--fm-base) !important;\n  --ytmusic-general-background-c: var(--fm-ink) !important;\n  --ytmusic-nav-bar: var(--fm-ink) !important;\n  --ytmusic-player-page-background: var(--fm-ink) !important;\n  --ytmusic-detail-header: var(--fm-ink) !important;\n  --ytmusic-player-bar-background: var(--fm-base) !important;\n  --ytmusic-brand-background-solid: var(--fm-surface) !important;\n  --ytmusic-color-black1: var(--fm-surface) !important;\n  --ytmusic-color-black2: var(--fm-base) !important;\n  --ytmusic-color-black4: var(--fm-ink) !important;\n  --ytmusic-search-background: var(--fm-base) !important;\n  --ytmusic-search-bar-background: rgba(125, 190, 240,0.08) !important;\n  --ytmusic-menu-popup-background: var(--fm-base) !important;\n  --ytmusic-dropdown-background: var(--fm-base) !important;\n  --ytmusic-dropdown-item-hover-background: var(--fm-surface) !important;\n  --ytmusic-dialog-background-color: var(--fm-base) !important;\n  --ytmusic-footer-background: var(--fm-base) !important;\n  --ytmusic-tabs-stuck-background: var(--fm-ink) !important;\n  --ytmusic-alert-with-actions-background: var(--fm-base) !important;\n  --ytmusic-text-primary: var(--fm-text) !important;\n  --ytmusic-text-secondary: var(--fm-muted) !important;\n  --ytmusic-wordmark-text: var(--fm-text) !important;\n  --ytmusic-playback-progress-color: var(--fm-accent) !important;\n  --ytmusic-brand-link-text: var(--fm-light) !important;\n  --ytmusic-call-to-action: var(--fm-light) !important;\n  --ytmusic-themed-blue: var(--fm-light) !important;\n  --ytmusic-focus-active: var(--fm-light) !important;\n  --ytmusic-setting-item-toggle-active: var(--fm-accent) !important;\n  --ytmusic-play-pause-button-background: var(--fm-light) !important;\n  --ytmusic-toggle-button-chip-active-background: var(--fm-light) !important;\n  --ytmusic-color-youtubered: var(--fm-accent) !important;\n  --ytmusic-static-brand-red: var(--fm-accent) !important;\n  --ytmusic-overlay-background-brand: rgba(81, 162, 218,0.9) !important;\n  --paper-slider-active-color: var(--fm-accent) !important;\n  --paper-slider-knob-color: var(--fm-light) !important;\n  --paper-slider-secondary-color: var(--fm-overlay) !important;\n  --paper-slider-container-color: var(--fm-surface) !important;\n  --paper-progress-active-color: var(--fm-accent) !important;\n}\n\nbody, ytmusic-app-layout, #layout { background: var(--fm-ink) !important; }\nytmusic-nav-bar, #nav-bar-background { background: var(--fm-ink) !important; border: 0 !important; }\n#guide-wrapper, #guide-content, tp-yt-app-drawer #contentContainer { background: var(--fm-ink) !important; }\nytmusic-player-bar { background: var(--fm-base) !important; border-top: 1px solid var(--fm-surface); }\n#progress-bar { --paper-slider-active-color: var(--fm-accent) !important; }\n\n/* chips and buttons */\nytmusic-chip-cloud-chip-renderer[chip-style=\"STYLE_DEFAULT\"] a,\nytmusic-chip-cloud-chip-renderer button { background: var(--fm-surface) !important; border-radius: 12px !important; }\nytmusic-chip-cloud-chip-renderer[is-selected] a,\nytmusic-chip-cloud-chip-renderer[is-selected] button { background: var(--fm-light) !important; color: var(--fm-ink) !important; }\nyt-button-shape button.yt-spec-button-shape-next--filled, a.sign-in-link { background: var(--fm-light) !important; color: var(--fm-ink) !important; }\n\n/* rounder artwork, like the rest of the rice */\nytmusic-two-row-item-renderer .image-wrapper, ytmusic-two-row-item-renderer img,\nytmusic-player #song-image, .thumbnail-image-wrapper img { border-radius: 12px !important; }\n\n::selection { background: var(--fm-light); color: var(--fm-ink); }\n::-webkit-scrollbar { width: 10px; background: transparent; }\n::-webkit-scrollbar-thumb { background: var(--fm-overlay); border-radius: 8px; }\n",
+    "domains": [
+     "music.youtube.com"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Fedora Mac · YouTube",
+  "enabled": true,
+  "updateUrl": null,
+  "installDate": 1798491198395,
+  "sections": [
+   {
+    "code": "/* Fedora Mac · YouTube (www.youtube.com), dark theme recoloured */\nhtml[dark], [dark] {\n  --yt-spec-base-background: #161925 !important;\n  --yt-spec-raised-background: #1c2030 !important;\n  --yt-spec-menu-background: #1c2030 !important;\n  --yt-spec-general-background-a: #161925 !important;\n  --yt-spec-general-background-b: #161925 !important;\n  --yt-spec-general-background-c: #1c2030 !important;\n  --yt-spec-brand-background-solid: #161925 !important;\n  --yt-spec-brand-background-primary: rgba(22, 25, 37,0.98) !important;\n  --yt-spec-badge-chip-background: rgba(125, 190, 240,0.1) !important;\n  --yt-spec-additive-background: rgba(125, 190, 240,0.1) !important;\n  --yt-spec-10-percent-layer: rgba(125, 190, 240,0.12) !important;\n  --yt-spec-text-primary: #e0e6f0 !important;\n  --yt-spec-text-secondary: #8a9bbd !important;\n  --yt-spec-call-to-action: #7dbef0 !important;\n  --yt-spec-static-brand-red: #51a2da !important;\n  --yt-spec-red-indicator: #51a2da !important;\n  --yt-brand-youtube-red: #51a2da !important;\n}\n.ytp-play-progress, .ytp-swatch-background-color { background: #51a2da !important; }\n::selection { background: #7dbef0; color: #161925; }\n",
+    "domains": [
+     "www.youtube.com"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Fedora Mac · Canva",
+  "enabled": true,
+  "updateUrl": null,
+  "installDate": 1798491198395,
+  "sections": [
+   {
+    "code": "/* Fedora Mac · Canva (www.canva.com)\n   Canva's class and variable names are generated and change with every release,\n   so this only touches things with stable names. For the rest, switch Canva to its\n   own dark theme: avatar (top right) > Settings > Your account > Theme > Dark. */\n::selection { background: #7dbef0; color: #161925; }\n::-webkit-scrollbar { width: 10px; height: 10px; background: transparent; }\n::-webkit-scrollbar-thumb { background: #3e4d72; border-radius: 8px; }\n::-webkit-scrollbar-thumb:hover { background: #8a9bbd; }\n:focus-visible { outline-color: #7dbef0 !important; }\n",
+    "domains": [
+     "www.canva.com"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Fedora Mac · Stylus",
+  "enabled": true,
+  "updateUrl": null,
+  "installDate": 1798491198395,
+  "sections": [
+   {
+    "code": "/* Fedora Mac · Stylus' own pages (manager, editor, popup) */\n:root {\n  color-scheme: dark;\n  --bg: #161925 !important; --fg: #e0e6f0 !important; --input-bg: #283250 !important;\n  --cmin: #000 !important; --cmax: #fff !important;\n  --c100: #161925 !important; --c99: #181b29 !important; --c98: #1a1e2c !important; --c97: #1c2030 !important;\n  --c95: #1f2436 !important; --c90: #262c42 !important; --c85: #2c334c !important; --c80: #323b57 !important;\n  --c75: #364060 !important; --c70: #3e4d72 !important; --c65: #48577d !important; --c60: #536288 !important;\n  --c50: #636b80 !important; --c45: #7580a0 !important; --c40: #8a9bbd !important; --c35: #98a6c2 !important;\n  --c30: #a6b2ca !important; --c20: #b8c2d5 !important; --c10: #c8ceda !important; --c00: #e0e6f0 !important;\n  --accent-1: #7dbef0 !important; --accent-2: #51a2da !important; --accent-3: #3c6eb4 !important;\n  --accent-4: #294172 !important; --accent-5: #1f2a4a !important;\n}\n::selection { background: #3c6eb4; color: #fff; }\n",
+    "urlPrefixes": [
+     "chrome-extension://clngdbkpkpeebahjckkjfobafhncgmne/"
+    ]
+   }
+  ]
+ }
+]

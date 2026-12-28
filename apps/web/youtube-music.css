@@ -1,0 +1,66 @@
+/* Fedora Mac · YouTube Music (music.youtube.com) */
+html, ytmusic-app, :root {
+  --fm-ink: #161925; --fm-base: #1c2030; --fm-surface: #283250; --fm-overlay: #3e4d72;
+  --fm-muted: #8a9bbd; --fm-text: #e0e6f0; --fm-light: #7dbef0; --fm-accent: #51a2da;
+
+  --ytmusic-background: var(--fm-ink) !important;
+  --ytmusic-general-background-a: var(--fm-base) !important;
+  --ytmusic-general-background-c: var(--fm-ink) !important;
+  --ytmusic-nav-bar: var(--fm-ink) !important;
+  --ytmusic-player-page-background: var(--fm-ink) !important;
+  --ytmusic-detail-header: var(--fm-ink) !important;
+  --ytmusic-player-bar-background: var(--fm-base) !important;
+  --ytmusic-brand-background-solid: var(--fm-surface) !important;
+  --ytmusic-color-black1: var(--fm-surface) !important;
+  --ytmusic-color-black2: var(--fm-base) !important;
+  --ytmusic-color-black4: var(--fm-ink) !important;
+  --ytmusic-search-background: var(--fm-base) !important;
+  --ytmusic-search-bar-background: rgba(125, 190, 240,0.08) !important;
+  --ytmusic-menu-popup-background: var(--fm-base) !important;
+  --ytmusic-dropdown-background: var(--fm-base) !important;
+  --ytmusic-dropdown-item-hover-background: var(--fm-surface) !important;
+  --ytmusic-dialog-background-color: var(--fm-base) !important;
+  --ytmusic-footer-background: var(--fm-base) !important;
+  --ytmusic-tabs-stuck-background: var(--fm-ink) !important;
+  --ytmusic-alert-with-actions-background: var(--fm-base) !important;
+  --ytmusic-text-primary: var(--fm-text) !important;
+  --ytmusic-text-secondary: var(--fm-muted) !important;
+  --ytmusic-wordmark-text: var(--fm-text) !important;
+  --ytmusic-playback-progress-color: var(--fm-accent) !important;
+  --ytmusic-brand-link-text: var(--fm-light) !important;
+  --ytmusic-call-to-action: var(--fm-light) !important;
+  --ytmusic-themed-blue: var(--fm-light) !important;
+  --ytmusic-focus-active: var(--fm-light) !important;
+  --ytmusic-setting-item-toggle-active: var(--fm-accent) !important;
+  --ytmusic-play-pause-button-background: var(--fm-light) !important;
+  --ytmusic-toggle-button-chip-active-background: var(--fm-light) !important;
+  --ytmusic-color-youtubered: var(--fm-accent) !important;
+  --ytmusic-static-brand-red: var(--fm-accent) !important;
+  --ytmusic-overlay-background-brand: rgba(81, 162, 218,0.9) !important;
+  --paper-slider-active-color: var(--fm-accent) !important;
+  --paper-slider-knob-color: var(--fm-light) !important;
+  --paper-slider-secondary-color: var(--fm-overlay) !important;
+  --paper-slider-container-color: var(--fm-surface) !important;
+  --paper-progress-active-color: var(--fm-accent) !important;
+}
+
+body, ytmusic-app-layout, #layout { background: var(--fm-ink) !important; }
+ytmusic-nav-bar, #nav-bar-background { background: var(--fm-ink) !important; border: 0 !important; }
+#guide-wrapper, #guide-content, tp-yt-app-drawer #contentContainer { background: var(--fm-ink) !important; }
+ytmusic-player-bar { background: var(--fm-base) !important; border-top: 1px solid var(--fm-surface); }
+#progress-bar { --paper-slider-active-color: var(--fm-accent) !important; }
+
+/* chips and buttons */
+ytmusic-chip-cloud-chip-renderer[chip-style="STYLE_DEFAULT"] a,
+ytmusic-chip-cloud-chip-renderer button { background: var(--fm-surface) !important; border-radius: 12px !important; }
+ytmusic-chip-cloud-chip-renderer[is-selected] a,
+ytmusic-chip-cloud-chip-renderer[is-selected] button { background: var(--fm-light) !important; color: var(--fm-ink) !important; }
+yt-button-shape button.yt-spec-button-shape-next--filled, a.sign-in-link { background: var(--fm-light) !important; color: var(--fm-ink) !important; }
+
+/* rounder artwork, like the rest of the rice */
+ytmusic-two-row-item-renderer .image-wrapper, ytmusic-two-row-item-renderer img,
+ytmusic-player #song-image, .thumbnail-image-wrapper img { border-radius: 12px !important; }
+
+::selection { background: var(--fm-light); color: var(--fm-ink); }
+::-webkit-scrollbar { width: 10px; background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--fm-overlay); border-radius: 8px; }
